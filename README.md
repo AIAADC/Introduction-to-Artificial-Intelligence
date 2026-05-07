@@ -1,2 +1,21 @@
-# Introduction-to-Artificial-Intelligence
-人工智能导论
+<div align="center">
+
+# 🤖 人工智能导论
+
+本仓为 AIAADC 大二课程资料仓，主要整理人工智能导论课件与课程资料。  
+年级总入口见：[AIA 大二课程资源总仓](https://github.com/AIAADC/Resources-for-sophomore-in-AIA)
+
+</div>
+
+---
+
+## 资料内容
+
+- `课件(2026)`：人工智能导论课程课件
+- 年级总仓中也整理了部分课程资料和真题入口
+
+## 使用建议
+
+1. 先把搜索、知识表示、机器学习等模块分清。
+2. 复习时建议先建立整体框架，再看具体算法细节。
+3. 可结合年级总仓中的 AI 导论入口查找真题资料。
